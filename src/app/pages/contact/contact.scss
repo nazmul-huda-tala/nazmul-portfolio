@@ -1,0 +1,171 @@
+
+:host {
+  display: block;
+}
+
+.contact-section {
+  min-height: 100vh;
+  padding: 85px 0;
+  background: #f8fafc;
+}
+
+.container {
+  width: min(1050px, 92%);
+  margin: 0 auto;
+}
+
+.section-heading {
+  margin-bottom: 60px;
+  text-align: center;
+
+  .eyebrow {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+  }
+
+  h1 {
+    margin: 12px 0;
+    color: #111827;
+    font-size: 42px;
+    font-weight: 800;
+
+    span {
+      color: #2563eb;
+    }
+  }
+
+  p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 25px;
+}
+
+.contact-info,
+.contact-message {
+  padding: 35px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+
+.contact-info h2,
+.contact-message h2 {
+  margin-bottom: 15px;
+  color: #1e293b;
+  font-size: 23px;
+}
+
+.info-description,
+.contact-message p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 25px;
+
+  .contact-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    background: #eff6ff;
+    border-radius: 10px;
+    font-size: 21px;
+  }
+
+  span,
+  a,
+  strong {
+    display: block;
+  }
+
+  span {
+    margin-bottom: 5px;
+    color: #94a3b8;
+    font-size: 12px;
+  }
+
+  a,
+  strong {
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+  }
+
+  a:hover {
+    color: #2563eb;
+  }
+}
+
+.contact-message {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  background: #eff6ff;
+
+  .message-icon {
+    margin-bottom: 20px;
+    font-size: 45px;
+  }
+
+  p {
+    margin-bottom: 25px;
+  }
+}
+
+.contact-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 20px;
+  background: #2563eb;
+  color: #ffffff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background 0.2s;
+
+  &:hover {
+    background: #1d4ed8;
+  }
+}
+
+@media (max-width: 750px) {
+  .contact-section {
+    padding: 60px 0;
+  }
+
+  .section-heading h1 {
+    font-size: 34px;
+  }
+
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-info,
+  .contact-message {
+    padding: 25px;
+  }
+}

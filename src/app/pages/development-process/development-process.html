@@ -1,0 +1,45 @@
+
+<section class="process-section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">HOW I WORK</span>
+
+      <h1>My Development <span>Process</span></h1>
+
+      <p>
+        A structured approach to understanding problems,
+        developing solutions and continuously improving.
+      </p>
+    </div>
+
+    <div class="process-grid">
+
+      @for (step of steps; track step.number) {
+        <article class="process-card">
+
+          <div class="process-card-top">
+            <span class="process-icon">{{ step.icon }}</span>
+            <span class="step-number">{{ step.number }}</span>
+          </div>
+
+          <h2>{{ step.title }}</h2>
+
+          <p>{{ step.description }}</p>
+
+        </article>
+      }
+
+    </div>
+
+    <div class="process-footer">
+      <span>💡</span>
+
+      <p>
+        I believe in learning by doing, writing understandable code
+        and improving through practice and feedback.
+      </p>
+    </div>
+
+  </div>
+</section>

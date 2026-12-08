@@ -1,0 +1,68 @@
+
+<section class="contact-section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">GET IN TOUCH</span>
+      <h1>Let's <span>Connect</span></h1>
+      <p>
+        Feel free to contact me for job opportunities,
+        collaboration or professional discussions.
+      </p>
+    </div>
+
+    <div class="contact-layout">
+
+      <div class="contact-info">
+        <h2>Contact Information</h2>
+
+        <p class="info-description">
+          I am interested in learning opportunities
+          and starting my professional career in software development.
+        </p>
+
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <span>Email</span>
+            <a [href]="mailtoLink">{{ email }}</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <span>Phone</span>
+            <a [href]="phoneLink">{{ phone }}</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <span>Location</span>
+            <strong>{{ location }}</strong>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="contact-message">
+        <div class="message-icon">💬</div>
+
+        <h2>Have an opportunity?</h2>
+
+        <p>
+          I would be happy to discuss how I can contribute,
+          learn and grow with your team.
+        </p>
+
+        <a [href]="mailtoLink" class="contact-button">
+          Send Me an Email <span>↗</span>
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+</section>

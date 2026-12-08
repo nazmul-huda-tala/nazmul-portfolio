@@ -1,0 +1,57 @@
+
+<section class="projects-section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">MY WORK</span>
+      <h1>Featured <span>Projects</span></h1>
+      <p>Some projects I have explored during my learning journey.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      @for (project of projects; track project.name) {
+        <article class="project-card">
+
+          <div class="project-icon">
+            {{ project.icon }}
+          </div>
+
+          <div class="project-info">
+            <span class="project-category">
+              {{ project.category }}
+            </span>
+
+            <h2>{{ project.name }}</h2>
+
+            <p>{{ project.description }}</p>
+
+            <div class="technologies">
+              @for (technology of project.technologies; track technology) {
+                <span>{{ technology }}</span>
+              }
+            </div>
+
+            <div class="project-footer">
+              <span class="project-status">
+                {{ project.status }}
+              </span>
+            </div>
+          </div>
+
+        </article>
+      }
+
+    </div>
+
+    <div class="projects-note">
+      <span>💡</span>
+      <p>
+        These projects represent my learning journey.
+        I am continuously improving them while developing
+        my programming and problem-solving skills.
+      </p>
+    </div>
+
+  </div>
+</section>

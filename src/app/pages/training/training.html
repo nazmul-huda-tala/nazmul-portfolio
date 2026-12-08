@@ -1,0 +1,54 @@
+
+<section class="training-section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">LEARNING & DEVELOPMENT</span>
+      <h1>Training & <span>Certifications</span></h1>
+      <p>My professional training and technical learning journey.</p>
+    </div>
+
+    <article class="training-card">
+
+      <div class="training-icon">
+        <span>🎓</span>
+      </div>
+
+      <div class="training-content">
+        <span class="training-label">IT TRAINING PROGRAM</span>
+
+        <h2>IDB-BISEW IT Scholarship Project</h2>
+
+        <p>
+          Completed IT training covering programming,
+          backend development, frontend development,
+          mobile application development and database technologies.
+        </p>
+
+        <div class="training-topics">
+          @for (technology of technologies; track technology.name) {
+            <div class="topic-item">
+              <strong>{{ technology.name }}</strong>
+              <span>{{ technology.category }}</span>
+            </div>
+          }
+        </div>
+      </div>
+
+    </article>
+
+    <div class="learning-approach">
+      <div class="approach-icon">💻</div>
+
+      <div>
+        <h2>Learning Through Practice</h2>
+        <p>
+          I continue to improve my programming knowledge
+          through personal projects, coding practice
+          and exploring software development concepts.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>

@@ -1,0 +1,60 @@
+
+<section class="skills-section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">MY TECHNICAL KNOWLEDGE</span>
+      <h1>Technical <span>Skills</span></h1>
+      <p>Technologies I have learned and practiced.</p>
+    </div>
+
+    <div class="skills-intro">
+      <h2>My Development Toolkit</h2>
+      <p>
+        I am building my technical foundation through training,
+        personal projects and continuous practice.
+        These levels represent my current learning stage.
+      </p>
+    </div>
+
+    <div class="skills-grid">
+      @for (skill of skills; track skill.name) {
+        <div class="skill-card">
+          <div class="skill-header">
+            <div>
+              <h3>{{ skill.name }}</h3>
+              <span>{{ skill.category }}</span>
+            </div>
+            <strong>{{ skill.level }}</strong>
+          </div>
+
+          <div
+            class="progress-track"
+            role="progressbar"
+            [attr.aria-label]="skill.name + ' learning progress indicator'"
+            [attr.aria-valuenow]="skill.percentage"
+            aria-valuemin="0"
+            aria-valuemax="100">
+            <div
+              class="progress-fill"
+              [style.width.%]="skill.percentage">
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+
+    <div class="learning-card">
+      <span class="learning-icon">📚</span>
+      <div>
+        <h3>Always Learning</h3>
+        <p>
+          My current focus is strengthening Java fundamentals,
+          Spring Boot, database management and REST API development
+          through hands-on practice.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>

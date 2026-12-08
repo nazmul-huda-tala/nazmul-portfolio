@@ -1,1 +1,192 @@
-/* You can add global styles to this file, and also import other style files */
+
+/* ==============================
+   GLOBAL THEME VARIABLES
+============================== */
+
+:root {
+  color-scheme: light;
+
+  --page-bg: #f8fafc;
+  --card-bg: #ffffff;
+  --text-primary: #111827;
+  --text-secondary: #64748b;
+  --border-color: #e2e8f0;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --page-bg: #0f172a;
+  --card-bg: #1e293b;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --border-color: #334155;
+}
+
+/* ==============================
+   BODY AND MAIN
+============================== */
+
+html,
+body {
+  min-height: 100%;
+  background: var(--page-bg);
+}
+
+body {
+  color: var(--text-primary);
+  transition: background 0.25s, color 0.25s;
+}
+
+main {
+  background: var(--page-bg);
+}
+
+/* ==============================
+   NAVBAR
+============================== */
+
+:root[data-theme='dark'] .navbar,
+:root[data-theme='dark'] .nav-links {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+:root[data-theme='dark'] .logo {
+  color: #f1f5f9;
+}
+
+:root[data-theme='dark'] .nav-links a {
+  color: #cbd5e1;
+}
+
+:root[data-theme='dark'] .nav-links a:hover,
+:root[data-theme='dark'] .nav-links a.active {
+  color: #60a5fa;
+}
+
+:root[data-theme='dark'] .menu-toggle span {
+  background: #f1f5f9;
+}
+
+/* ==============================
+   ALL PAGE SECTIONS
+============================== */
+
+:root[data-theme='dark'] main section {
+  background-color: #0f172a;
+  color: #f1f5f9;
+}
+
+/* ==============================
+   COMMON CARDS
+============================== */
+
+:root[data-theme='dark'] main article,
+:root[data-theme='dark'] main .card,
+:root[data-theme='dark'] main .education-content,
+:root[data-theme='dark'] main .education-note,
+:root[data-theme='dark'] main .training-card,
+:root[data-theme='dark'] main .learning-approach,
+:root[data-theme='dark'] main .contact-info,
+:root[data-theme='dark'] main .contact-message,
+:root[data-theme='dark'] main .project-card,
+:root[data-theme='dark'] main .skill-card,
+:root[data-theme='dark'] main .topic-item {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+/* ==============================
+   TEXT COLORS
+============================== */
+
+:root[data-theme='dark'] main h1,
+:root[data-theme='dark'] main h2,
+:root[data-theme='dark'] main h3,
+:root[data-theme='dark'] main strong {
+  color: #f1f5f9;
+}
+
+:root[data-theme='dark'] main p,
+:root[data-theme='dark'] main small,
+:root[data-theme='dark'] main .education-content p,
+:root[data-theme='dark'] main .training-content p,
+:root[data-theme='dark'] main .info-description {
+  color: #cbd5e1;
+}
+
+/* ==============================
+   HOME PAGE
+============================== */
+
+:root[data-theme='dark'] .hero,
+:root[data-theme='dark'] .intro-strip {
+  background: #0f172a;
+}
+
+:root[data-theme='dark'] .hero-tech span {
+  background: #1e293b;
+  border-color: #334155;
+  color: #cbd5e1;
+}
+
+:root[data-theme='dark'] .btn-outline {
+  color: #f1f5f9;
+  border-color: #475569;
+}
+
+:root[data-theme='dark'] .greeting {
+  background: #1e3a5f;
+  color: #93c5fd;
+}
+
+/* ==============================
+   EDUCATION / TRAINING / CONTACT
+============================== */
+
+:root[data-theme='dark'] .education-section,
+:root[data-theme='dark'] .training-section,
+:root[data-theme='dark'] .contact-section {
+  background: #0f172a;
+}
+
+:root[data-theme='dark'] .education-result {
+  color: #4ade80;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+:root[data-theme='dark'] .footer {
+  background: #020617;
+  border-color: #334155;
+}
+
+/* ==============================
+   THEME TOGGLE BUTTON
+============================== */
+
+:root[data-theme='dark'] .theme-button {
+  background: #334155;
+  border-color: #475569;
+  color: #ffffff;
+}
+
+/* ==============================
+   SMOOTH THEME TRANSITION
+============================== */
+
+body,
+.navbar,
+.hero,
+.intro-strip,
+main section,
+main article,
+.footer {
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}

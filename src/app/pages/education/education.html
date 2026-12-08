@@ -1,0 +1,47 @@
+
+<section class="education-section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">MY ACADEMIC BACKGROUND</span>
+      <h1>Education <span>Journey</span></h1>
+      <p>My academic qualifications and educational background.</p>
+    </div>
+
+    <div class="education-timeline">
+
+      @for (education of educationList; track education.degree) {
+        <article class="education-card">
+
+          <div class="timeline-marker">
+            <span>🎓</span>
+          </div>
+
+          <div class="education-content">
+            <div class="education-header">
+              <span class="education-year">{{ education.year }}</span>
+              <span class="education-result">{{ education.result }}</span>
+            </div>
+
+            <h2>{{ education.degree }}</h2>
+
+            <h3>{{ education.institution }}</h3>
+
+            <p>{{ education.description }}</p>
+          </div>
+
+        </article>
+      }
+
+    </div>
+
+    <div class="education-note">
+      <span>📖</span>
+      <p>
+        My academic journey has helped me build a foundation
+        for continuous learning and personal development.
+      </p>
+    </div>
+
+  </div>
+</section>
