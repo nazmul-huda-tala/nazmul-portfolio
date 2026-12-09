@@ -1,4 +1,3 @@
-
 import { Component } from '@angular/core';
 
 @Component({
@@ -25,7 +24,7 @@ export class Projects {
         'A food-sharing application concept developed as a learning project to explore Android development and Firebase.',
       technologies: ['Java', 'Android', 'Firebase'],
       status: 'Learning Project',
-      icon: '🍱'
+      icon: '🍽️'
     },
     {
       name: 'FirebaseChatApp',

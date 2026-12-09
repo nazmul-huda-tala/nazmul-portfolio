@@ -1,10 +1,9 @@
-
-<button
+﻿<button
   type="button"
   class="theme-button"
   (click)="themeService.toggleTheme()"
-  [attr.aria-label]="themeService.isDarkMode() ? 'Switch to light mode' : 'Switch to dark mode'">
-
-  {{ themeService.isDarkMode() ? '☀️' : '🌙' }}
-
+  [attr.aria-label]="themeService.isDarkMode() ? 'Switch to light mode' : 'Switch to dark mode'"
+  [attr.aria-pressed]="themeService.isDarkMode()">
+  <span class="theme-icon" aria-hidden="true">{{ themeService.isDarkMode() ? '☀' : '☾' }}</span>
+  <span class="theme-label">{{ themeService.isDarkMode() ? 'Light' : 'Dark' }}</span>
 </button>

@@ -1,5 +1,4 @@
-
-/* ==============================
+﻿/* ==============================
    GLOBAL THEME VARIABLES
 ============================== */
 
@@ -11,6 +10,7 @@
   --text-primary: #111827;
   --text-secondary: #64748b;
   --border-color: #e2e8f0;
+  --accent: #2563eb;
 }
 
 :root[data-theme='dark'] {
@@ -21,11 +21,22 @@
   --text-primary: #f1f5f9;
   --text-secondary: #cbd5e1;
   --border-color: #334155;
+  --accent: #60a5fa;
 }
 
 /* ==============================
-   BODY AND MAIN
+   BASE
 ============================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 html,
 body {
@@ -34,12 +45,60 @@ body {
 }
 
 body {
+  margin: 0;
   color: var(--text-primary);
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.5;
   transition: background 0.25s, color 0.25s;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
 }
 
 main {
   background: var(--page-bg);
+  min-height: calc(100vh - 76px);
+}
+
+main:focus {
+  outline: none;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  z-index: 10000;
+}
+
+.skip-link:focus {
+  position: fixed;
+  left: 16px;
+  top: 16px;
+  width: auto;
+  height: auto;
+  padding: 12px 16px;
+  background: #2563eb;
+  color: #ffffff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.2);
+}
+
+:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
 }
 
 /* ==============================

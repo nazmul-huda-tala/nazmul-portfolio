@@ -1,5 +1,4 @@
-
-:host {
+﻿:host {
   display: block;
 }
 
@@ -88,6 +87,8 @@
     background: #eff6ff;
     border-radius: 10px;
     font-size: 21px;
+    color: #2563eb;
+    font-weight: 700;
   }
 
   span,
@@ -133,6 +134,12 @@
   }
 }
 
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 .contact-button {
   display: inline-flex;
   align-items: center;
@@ -144,10 +151,23 @@
   text-decoration: none;
   font-size: 14px;
   font-weight: 700;
-  transition: background 0.2s;
+  transition: background 0.2s, transform 0.2s, border-color 0.2s;
 
   &:hover {
     background: #1d4ed8;
+    transform: translateY(-1px);
+  }
+
+  &.secondary {
+    background: #ffffff;
+    color: #1e293b;
+    border: 1px solid #cbd5e1;
+  }
+
+  &.secondary:hover {
+    background: #f8fafc;
+    border-color: #2563eb;
+    color: #2563eb;
   }
 }
 

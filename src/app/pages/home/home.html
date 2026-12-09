@@ -23,7 +23,7 @@
 
       <div class="hero-actions">
         <a routerLink="/projects" class="btn btn-primary">
-          Explore Projects <span>↗</span>
+          Explore Projects <span aria-hidden="true">&rarr;</span>
         </a>
 
         <a routerLink="/contact" class="btn btn-outline">
@@ -34,7 +34,7 @@
           href="/documents/Nazmul_Huda_CV.pdf"
           download="Nazmul_Huda_CV.pdf"
           class="btn btn-outline">
-          Download CV ↓
+          Download CV <span aria-hidden="true">&darr;</span>
         </a>
       </div>
 
@@ -49,7 +49,7 @@
     <div class="hero-image">
       <div class="image-frame">
 
-        <img
+        <img width="340" height="390" fetchpriority="high" decoding="async"
           src="/images/profile.jpg"
           alt="MD. Nazmul Huda - Profile Photo"
           class="profile-photo"
@@ -58,7 +58,7 @@
       </div>
 
       <div class="floating-card">
-        <span class="card-icon">⌘</span>
+        <span class="card-icon" aria-hidden="true">&lt;/&gt;</span>
 
         <div>
           <strong>Developer</strong>
@@ -76,6 +76,6 @@
       Building skills through practice, projects and continuous learning.
     </p>
 
-    <a routerLink="/about">More About Me ↗</a>
+    <a routerLink="/about">More About Me <span aria-hidden="true">&rarr;</span></a>
   </div>
 </section>

@@ -1,8 +1,7 @@
-
-<header class="navbar">
+﻿<header class="navbar">
   <div class="container navbar-container">
 
-    <a routerLink="/" class="logo" (click)="closeMenu()">
+    <a routerLink="/" class="logo" (click)="closeMenu()" aria-label="Go to homepage">
       <span class="logo-mark">N</span>
       <span>NAZMUL<span class="logo-highlight">.</span></span>
     </a>
@@ -12,13 +11,14 @@
       type="button"
       (click)="toggleMenu()"
       [attr.aria-expanded]="menuOpen"
+      aria-controls="primary-navigation"
       aria-label="Toggle navigation menu">
       <span></span>
       <span></span>
       <span></span>
     </button>
 
-    <nav class="nav-links" [class.active]="menuOpen">
+    <nav id="primary-navigation" class="nav-links" [class.active]="menuOpen" aria-label="Primary navigation">
       <a routerLink="/" routerLinkActive="active"
          [routerLinkActiveOptions]="{ exact: true }"
          (click)="closeMenu()">Home</a>
@@ -38,22 +38,27 @@
       <a routerLink="/training" routerLinkActive="active"
          (click)="closeMenu()">Training</a>
 
-
-<a routerLink="/development-process"
-   routerLinkActive="active"
-   (click)="closeMenu()">
-  Process
-</a>
-
+      <a routerLink="/development-process"
+         routerLinkActive="active"
+         (click)="closeMenu()">Process</a>
 
       <a routerLink="/contact" routerLinkActive="active"
          (click)="closeMenu()">Contact</a>
+
+      <div class="mobile-socials">
+        <a href="https://github.com/nazmul-huda-tala" target="_blank" rel="noopener noreferrer" (click)="closeMenu()">GitHub</a>
+        <a href="https://www.linkedin.com/in/nazmul-huda-759694218/" target="_blank" rel="noopener noreferrer" (click)="closeMenu()">LinkedIn</a>
+      </div>
     </nav>
 
-    <a routerLink="/contact" class="nav-button">
-      Hire Me <span>↗</span>
-    </a>
-    <app-theme-toggle />
+    <div class="nav-actions">
+      <a class="social-link" href="https://github.com/nazmul-huda-tala" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub</a>
+      <a class="social-link" href="https://www.linkedin.com/in/nazmul-huda-759694218/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">LinkedIn</a>
+      <a routerLink="/contact" class="nav-button">
+        Hire Me <span aria-hidden="true">&rarr;</span>
+      </a>
+      <app-theme-toggle />
+    </div>
 
   </div>
 </header>

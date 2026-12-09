@@ -1,5 +1,4 @@
-
-import { Component } from '@angular/core';
+﻿import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-contact',
@@ -11,6 +10,8 @@ export class Contact {
   email = 'nazmulhudatala@gmail.com';
   phone = '+8801914171959';
   location = 'Satkhira, Bangladesh';
+  linkedinUrl = 'https://www.linkedin.com/in/nazmul-huda-759694218/';
+  githubUrl = 'https://github.com/nazmul-huda-tala';
 
   get mailtoLink(): string {
     return `mailto:${this.email}`;

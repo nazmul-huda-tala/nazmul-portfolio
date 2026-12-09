@@ -1,5 +1,4 @@
-
-<footer class="footer">
+﻿<footer class="footer">
   <div class="container">
 
     <div class="footer-content">
@@ -14,6 +13,11 @@
           Aspiring Java Backend Developer.
           Passionate about learning and building software.
         </p>
+
+        <div class="footer-socials">
+          <a href="https://github.com/nazmul-huda-tala" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub</a>
+          <a href="https://www.linkedin.com/in/nazmul-huda-759694218/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">LinkedIn</a>
+        </div>
       </div>
 
       <div class="footer-links">
@@ -44,10 +48,12 @@
 
     <div class="footer-bottom">
       <p>
-        © {{ currentYear }} MD. NAZMUL HUDA. All rights reserved.
+        &copy; {{ currentYear }} MD. NAZMUL HUDA. All rights reserved.
       </p>
 
-      <a routerLink="/">Back to Top ↑</a>
+      <button type="button" class="back-to-top" (click)="scrollToTop()">
+        Back to top <span aria-hidden="true">&uarr;</span>
+      </button>
     </div>
 
   </div>

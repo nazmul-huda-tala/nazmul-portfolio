@@ -1,5 +1,4 @@
-
-<section class="contact-section">
+﻿<section class="contact-section">
   <div class="container">
 
     <div class="section-heading">
@@ -22,7 +21,7 @@
         </p>
 
         <div class="contact-item">
-          <div class="contact-icon">✉️</div>
+          <div class="contact-icon" aria-hidden="true">&#9993;</div>
           <div>
             <span>Email</span>
             <a [href]="mailtoLink">{{ email }}</a>
@@ -30,7 +29,7 @@
         </div>
 
         <div class="contact-item">
-          <div class="contact-icon">📞</div>
+          <div class="contact-icon" aria-hidden="true">&#9742;</div>
           <div>
             <span>Phone</span>
             <a [href]="phoneLink">{{ phone }}</a>
@@ -38,17 +37,33 @@
         </div>
 
         <div class="contact-item">
-          <div class="contact-icon">📍</div>
+          <div class="contact-icon" aria-hidden="true">&#128205;</div>
           <div>
             <span>Location</span>
             <strong>{{ location }}</strong>
           </div>
         </div>
 
+        <div class="contact-item">
+          <div class="contact-icon" aria-hidden="true">in</div>
+          <div>
+            <span>LinkedIn</span>
+            <a [href]="linkedinUrl" target="_blank" rel="noopener noreferrer">linkedin.com/in/nazmul-huda-759694218</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon" aria-hidden="true">&lt;/&gt;</div>
+          <div>
+            <span>GitHub</span>
+            <a [href]="githubUrl" target="_blank" rel="noopener noreferrer">github.com/nazmul-huda-tala</a>
+          </div>
+        </div>
+
       </div>
 
       <div class="contact-message">
-        <div class="message-icon">💬</div>
+        <div class="message-icon" aria-hidden="true">&#9993;</div>
 
         <h2>Have an opportunity?</h2>
 
@@ -57,9 +72,19 @@
           learn and grow with your team.
         </p>
 
-        <a [href]="mailtoLink" class="contact-button">
-          Send Me an Email <span>↗</span>
-        </a>
+        <div class="contact-actions">
+          <a [href]="mailtoLink" class="contact-button">
+            Send Me an Email <span aria-hidden="true">&rarr;</span>
+          </a>
+
+          <a [href]="linkedinUrl" target="_blank" rel="noopener noreferrer" class="contact-button secondary">
+            LinkedIn
+          </a>
+
+          <a [href]="githubUrl" target="_blank" rel="noopener noreferrer" class="contact-button secondary">
+            GitHub
+          </a>
+        </div>
       </div>
 
     </div>

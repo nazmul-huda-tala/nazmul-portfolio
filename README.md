@@ -1,59 +1,108 @@
-# NazmulPortfolio
+﻿# MD. Nazmul Huda — Portfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.32.
+Personal portfolio website built with **Angular** to showcase my profile, skills, projects, education, training, and contact information.
 
-## Development server
+**Live site:** https://nazmul-portfolio-inky.vercel.app/
 
-To start a local development server, run:
+## Overview
 
-```bash
-ng serve
-```
+This project is a responsive single-page portfolio for an aspiring Java Backend Developer. It includes:
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- A clean landing page with profile and call-to-action links
+- Dedicated sections for About, Skills, Projects, Education, Training, and Development Process
+- Contact information with direct email/phone/social links
+- Light/Dark theme support (with saved preference)
+- SEO and social sharing metadata (Open Graph, Twitter card, JSON-LD)
+- Vercel SPA routing configuration for deep-link refresh support
 
-## Code scaffolding
+## Tech Stack
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- **Frontend:** Angular 21 (standalone components), TypeScript, SCSS
+- **Routing:** Angular Router (lazy-loaded routes)
+- **Build/Tooling:** Angular CLI
+- **Testing:** Vitest (Angular unit-test builder)
+- **Deployment:** Vercel
 
-```bash
-ng generate component component-name
-```
+## Featured Sections
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+- **Home** — quick introduction and primary actions (projects/contact/CV)
+- **About** — background and career objective
+- **Skills** — current technical learning areas
+- **Projects** — learning projects and tech used
+- **Education / Training** — academic and professional training details
+- **Development Process** — how I approach building software
+- **Contact** — email, phone, location, LinkedIn, GitHub
 
-```bash
-ng generate --help
-```
+## Getting Started (Local Development)
 
-## Building
+### Prerequisites
 
-To build the project run:
+- Node.js (LTS recommended)
+- npm
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+### Install dependencies
 
 ```bash
-ng e2e
+npm install
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+### Run locally
 
-## Additional Resources
+```bash
+npm start
+```
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Then open `http://localhost:4200/`.
+
+## Available Scripts
+
+```bash
+npm start      # Start local dev server
+npm run build  # Create production build
+npm test       # Run unit tests (Vitest)
+```
+
+## Project Structure (high level)
+
+```text
+src/
+  app/
+    pages/                 # Route pages (home, about, skills, projects, etc.)
+    shared/components/     # Reusable UI (navbar, footer, theme toggle)
+    core/services/         # App services (theme)
+  index.html               # Global metadata / SEO / social tags
+public/
+  images/                  # Profile image
+  documents/               # CV PDF
+  robots.txt               # Search engine crawling rules
+  sitemap.xml              # Sitemap for search engines
+vercel.json                # SPA rewrites + static asset caching headers
+```
+
+## Deployment (Vercel)
+
+This project includes a `vercel.json` with SPA rewrites so route refreshes (e.g. `/about`) work correctly.
+
+Typical setup:
+- Framework preset: **Angular**
+- Build command: `npm run build`
+- Output directory: `dist/nazmul-portfolio/browser` (or the Angular build output shown by your Vercel build logs)
+
+## Customization Notes
+
+When reusing/customizing this portfolio, update:
+- `src/index.html` (site URL, metadata, JSON-LD)
+- `public/robots.txt` and `public/sitemap.xml` (site URL)
+- `src/app/pages/contact/*` and footer/navbar links (social/contact links)
+- `public/documents/Nazmul_Huda_CV.pdf` and `public/images/profile.jpg`
+
+## Contact
+
+- **Email:** nazmulhudatala@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/nazmul-huda-759694218/
+- **GitHub:** https://github.com/nazmul-huda-tala
+- **Portfolio:** https://nazmul-portfolio-inky.vercel.app/
+
+---
+
+© MD. Nazmul Huda
